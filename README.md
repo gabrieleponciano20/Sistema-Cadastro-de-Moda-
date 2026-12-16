@@ -24,10 +24,6 @@ O objetivo é **pedagógico**: mostrar, com o mínimo de ferramentas possível, 
 * **Servidor Web & Infraestrutura:** Apache, Docker e Docker Compose
 
 ---
-## Capturas de Tela
-
-![Cadastro](camelli.png)
----
 
 ## Como Executar o Projeto
 
